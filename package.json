@@ -1,0 +1,31 @@
+{
+  "name": "Aula_02",
+  "version": "1.0.0",
+  "description": "Aula 02",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node --watch server.js",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Pedro-Reis11/02_bd_aula.git"
+  },
+  "keywords": [
+    "Node.js",
+    "MySQL",
+    "React-Native"
+  ],
+  "author": "Pedro Reis",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Pedro-Reis11/02_bd_aula.git"
+  },
+  "homepage": "https://github.com/Pedro-Reis11/02_bd_aula.git",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "mysql2": "^3.23.3"
+  }
+}
