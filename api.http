@@ -92,12 +92,12 @@ Content-Type: application/json
 
 
 ### Atualizar pedido
-PUT http://localhost:3000/pedidos/4
+PUT http://localhost:3000/pedidos/5
 Content-Type: application/json
 
 {
   "id_cliente": 2,
-  "id_livro": 3,
+  "id_livro": 2,
   "data_pedido": "2026-08-24",
   "quantidade": 3
 }
