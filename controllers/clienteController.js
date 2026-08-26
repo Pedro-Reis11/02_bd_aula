@@ -83,6 +83,12 @@ export const atualizarCliente = (req, res) => {
         data_cadastro
     } = req.body;
 
+    if (!nome || !email || !data_cadastro) {
+        return res.status(400).json({
+            msg_erro: 'Todos os campos são obrigatórios!'
+        });
+    }
+
     const query = `
     UPDATE cliente
     SET nome = ?,

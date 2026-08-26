@@ -84,6 +84,12 @@ export const atualizarPedido = (req,res)=>{
         quantidade
     } = req.body;
 
+    if(!id_cliente || !id_livro || !data_pedido || !quantidade){
+        return res.status(400).json({
+            msg_erro: 'Todos os campos são obrigatórios!'
+        });
+    }
+
     const query = `
     UPDATE pedido
     SET id_cliente = ?,
@@ -100,7 +106,7 @@ export const atualizarPedido = (req,res)=>{
         });
     }
 
-    if(resultado.afectedRows === 0){
+    if(resultado.affectedRows === 0){
         return res.status(404).json({
             msg_erro: `Nenhum pedido encontrado com o ID ${id}`
         });
@@ -124,7 +130,7 @@ export const removerPedido = (req,res)=>{
         });
     }
 
-    if(resultado.afectedRows === 0){
+    if(resultado.affectedRows === 0){
         return res.status(404).json({
             msg_erro: `Nenhum pedido encontrado com o ID ${id}`
         });
