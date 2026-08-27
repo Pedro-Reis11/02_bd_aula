@@ -25,6 +25,7 @@
   "homepage": "https://github.com/Pedro-Reis11/02_bd_aula.git",
   "dependencies": {
     "cors": "^2.8.6",
+    "expo": "^57.0.17",
     "express": "^5.2.1",
     "mysql2": "^3.23.3"
   }
